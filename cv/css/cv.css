@@ -2,8 +2,23 @@
     box-sizing: border-box;
 }
 
+header{
+    display: flex;
+    text-align: center;
+}
+
+.presentation{
+    align-items: center;
+    margin: 20px;
+    font-weight: bold;
+}
+
 body{
     background-color: #4E6E8E;
+}
+
+h1{
+    color: brown;
 }
 
 h2{
