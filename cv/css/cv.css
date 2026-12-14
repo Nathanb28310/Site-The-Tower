@@ -24,3 +24,10 @@ h1{
 h2{
     color: blue;
 }
+
+article, aside{
+    background-color: skyblue;
+    padding: 12px;
+    border-radius: 20px;
+    margin: 20px 12px;
+}
