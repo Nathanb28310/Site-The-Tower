@@ -42,5 +42,12 @@ article, aside{
 
 article:hover, aside:hover{
         transform: translateY(-8px);
+        background-color: white;
         transition: all 0.5s ease;
+        border-color: red;
+        box-shadow: red 10px 5px 20px;
+        a, h2{
+            transition: all 0.5s ease;
+            color: red;
+        }
     }
