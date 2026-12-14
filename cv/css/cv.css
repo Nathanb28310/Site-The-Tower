@@ -1,0 +1,11 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #4E6E8E;
+}
+
+h2{
+    color: blue;
+}
