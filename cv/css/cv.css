@@ -9,6 +9,9 @@ header {
     top: 0;
     z-index: 10;
     align-items: center;
+    padding: 20px;
+    background-color: beige;
+    border-radius: 15px;
 }
 
 .presentation {
